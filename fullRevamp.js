@@ -39579,6 +39579,9 @@ document.getElementById("options_kofi").onclick = function () {
   window.open("https://ko-fi.com/keenedev", "_blank");
 }
 
+document.getElementById("options_otherGames").onclick = function () {
+  window.open("steamLink", "_blank");
+}
 
 //fire Tree
 
