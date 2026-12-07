@@ -39580,7 +39580,7 @@ document.getElementById("options_kofi").onclick = function () {
 }
 
 document.getElementById("options_otherGames").onclick = function () {
-  window.open("steamLink", "_blank");
+  window.open("https://store.steampowered.com/app/5168240/Ascent_of_Shape/?beta=0", "_blank");
 }
 
 //fire Tree
